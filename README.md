@@ -1,4 +1,4 @@
-# Resilience.OS: Interoperable AI Climate Platform for G7 Nations
+# ESG Resilience.OS: Interoperable AI Climate Platform for G7 Nations
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Stack](https://img.shields.io/badge/Tech-FastAPI%20%7C%20React%20%7C%20Gemini-blue)](https://fastapi.tiangolo.com/)
